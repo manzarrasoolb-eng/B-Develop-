@@ -10,6 +10,9 @@ export const metadata: Metadata = {
   title: 'Nexus3D Studio: Build 3D Apps & Games',
   description:
     'Nexus3D Studio is a browser-based workspace for building 3D apps and games. Sign in with email, Google, or GitHub.',
+  verification: {
+    google: 'TMfWJPpYRjudys5RnE9KZwqHCyFBXsEKAs5pA4S3O2Y',
+  },
 }
 
 export const viewport: Viewport = {
